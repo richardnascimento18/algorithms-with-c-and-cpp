@@ -38,8 +38,8 @@ std::unique_ptr<int[]> make_squares(std::size_t count) {
   // TODO 2:
   // Iterate through all valid array indices
   // and assign their squares.
-  for (std::size_t i = 0; i < count; i++) {
-    numberArray[i] = (int)(i * i);
+  for (std::size_t i = 0; i < count; ++i) {
+    numberArray[i] = static_cast<int>(i * i);
   }
 
   // TODO 3:
